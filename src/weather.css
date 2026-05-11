@@ -1,0 +1,38 @@
+
+.weatherpage{
+  font-family: Arial;
+  background-color: #0f1d2b;
+  color: white;
+}
+
+
+.weather {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap:40px;
+  text-align: center;
+  background-color: #0f1d2b;
+  height: 90vh;
+  
+}
+
+.weather h1{
+  color: white;
+}
+.search{
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  
+}
+.search input{
+  border-radius: 6px;
+}
+.search button img{
+  height: 20px;
+  
+}
+.search button{
+  border-radius: 5px
+}

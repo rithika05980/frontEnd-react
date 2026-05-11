@@ -1,0 +1,107 @@
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   background-color: #06192d;
+}
+
+
+
+.loginform {
+  width: 300px;
+  padding: 25px;
+  background-color: #0056b3;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(243, 241, 241, 0);
+  text-align: center;
+}
+.loginform:hover{
+  cursor: pointer;
+  background-color: #023263;
+}
+.loginform input{
+  background-color: #214061;
+}
+.loginform input:hover{
+  background-color: #f4f4f4;
+}
+
+.loginform h2 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+.loginform input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.loginform button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+.forms{
+  background-color: #06192d;
+ height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+.inputs{
+  width: 300px;
+  padding: 25px;
+  background-color: #0056b3;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(243, 241, 241, 0);
+}
+.inputs:hover{
+  cursor: pointer;
+  background-color: #023263;}
+.inputs input:hover{
+      background-color: white;
+}
+
+.forms input,.forms button{
+ background-color: #214061;
+  border: 2px solid white;
+  color: white;
+}
+.form2{
+  background-color: #06192d;
+ height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+.inputs2{
+  width: 300px;
+  padding: 25px;
+  background-color: #0056b3;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(243, 241, 241, 0);
+}
+.inputs2:hover{
+  cursor: pointer;
+  background-color: #023263;}
+.inputs2 input:hover{
+      background-color: white;
+}
+.form2 input,.form2 button{
+ background-color: #214061;
+  border: 2px solid white;
+  color: white;
+}

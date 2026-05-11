@@ -1,0 +1,33 @@
+h1{
+    background-color: aqua;
+}
+#reset{
+    height: 30px;
+    width: 95px;
+}
+ #main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap:10px;
+ } 
+ #button button{
+    background-color:rgb(188, 174, 201);
+    border:2px solid blue;
+    border-radius: 5px;
+    color: white;
+
+  }
+  #button #equal{
+    background-color: red;
+  }
+  #overall{
+    border:2px solid blue;
+    border-radius: 5px;
+    background-color: blue;
+
+  }
+  #overall input{
+    background-color: blue;
+    border: 2px solid blue;
+  } 
