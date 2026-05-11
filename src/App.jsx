@@ -9,7 +9,7 @@ import Dashboard from "./dashboard";
 import Form from "./Form";
 import Form1 from "./Form1";
 import Form2 from "./Form2";
-import Inventorymanagement from "./Inventorymanagement";
+import Inventorymanagement from "./inventorymanagement";
 
 export default function App() {
   return (
